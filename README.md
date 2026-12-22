@@ -73,4 +73,4 @@ examples/                       # working .clangd, .vscode/*, scripts/ue.sh
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE) applies to the project-owned work. Earlier versions remain available under the terms under which they were received.

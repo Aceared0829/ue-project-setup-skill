@@ -68,4 +68,4 @@ examples/                       # 可直接使用的 .clangd、.vscode/*、scrip
 
 ## 许可证
 
-MIT —— 见 [LICENSE](LICENSE)。
+项目自有内容采用 [MITNC-1.0](LICENSE)。此前版本已授予的许可继续按当时的条款适用。
